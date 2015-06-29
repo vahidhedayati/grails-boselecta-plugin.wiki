@@ -6,11 +6,19 @@
 boselecta.formatting="JSON"
 
 /* Unlimited depth to your lookups.
-* Define a value default depth set as 10.
-* This is the depth of relations so Continents hasMany relations with 40 
+* Define a value default depth set as 4.
+* This is the depth of relations so Continents hasMany relations with 4 
 * other objects.
+*
+* To override this and the plugin default add
+* domainDepth="6" 
+* to any <bo:selecta call you make, this then sets it for that specific call
+* remember if its a default country to city as in one to another relation 
+* then domainDepth can be set to 0, its only if Country has many cities, roads, citizens
+* and you wish to update multiple boxes with one selection update that you need to pay
+* attention to depth.
 */
-boselecta.depth="40"
+boselecta.depth="4"
 
 
 
